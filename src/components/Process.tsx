@@ -74,9 +74,9 @@ export default function Process() {
         </div>
 
         <div className="text-center mt-20">
-          <button className="mint-button">
+          <a href="#book" className="mint-button">
             Start Step 1 Today
-          </button>
+          </a>
         </div>
       </div>
     </section>

@@ -27,9 +27,8 @@ const faqs = [
 
 export default function FAQ() {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
-
   return (
-    <section className="py-24 bg-charcoal">
+    <section id="faq" className="py-24 bg-charcoal scroll-mt-24">
       <div className="container mx-auto px-6 max-w-4xl">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-extrabold mb-4">

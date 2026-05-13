@@ -51,7 +51,7 @@ const tiers = [
 
 export default function Pricing() {
   return (
-    <section className="py-24 bg-white/5">
+    <section id="pricing" className="py-24 bg-white/5 scroll-mt-24">
       <div className="container mx-auto px-6">
         <div className="text-center mb-20">
           <h2 className="text-4xl md:text-5xl font-extrabold mb-4">
@@ -104,9 +104,9 @@ export default function Pricing() {
                 </div>
               )}
 
-              <button className={t.popular ? 'mint-button w-full' : 'ghost-button w-full'}>
+              <a href="#book" className={`${t.popular ? 'mint-button' : 'ghost-button'} w-full text-center`}>
                 {t.cta}
-              </button>
+              </a>
             </motion.div>
           ))}
         </div>

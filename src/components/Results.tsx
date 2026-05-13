@@ -25,7 +25,7 @@ export default function Results() {
   const prev = () => setCurrentIndex((prev) => (prev - 1 + cases.length) % cases.length);
 
   return (
-    <section className="py-24 bg-charcoal">
+    <section id="results" className="py-24 bg-charcoal scroll-mt-24">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-extrabold mb-4">
@@ -121,9 +121,9 @@ export default function Results() {
           
           <div className="bg-white/5 p-12 rounded-3xl border border-white/10">
             <h4 className="text-2xl font-bold mb-6 italic">Don't wait to become our next success story.</h4>
-            <button className="mint-button">
+            <a href="#book" className="mint-button">
               Start Your Transformation
-            </button>
+            </a>
           </div>
         </div>
       </div>

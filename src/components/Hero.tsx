@@ -3,7 +3,7 @@ import { CheckCircle2 } from 'lucide-react';
 
 export default function Hero() {
   return (
-    <section className="relative min-h-screen flex items-center pt-20 pb-12 overflow-hidden">
+    <section id="hero" className="relative min-h-screen flex items-center pt-20 pb-12 overflow-hidden scroll-mt-24">
       <div className="container mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         <motion.div 
           initial={{ opacity: 0, x: -50 }}
@@ -34,12 +34,12 @@ export default function Hero() {
           </div>
 
           <div className="flex flex-col sm:flex-row gap-4">
-            <button className="mint-button">
+            <a href="#book" className="mint-button text-center">
               Book Free Consultation
-            </button>
-            <button className="ghost-button">
+            </a>
+            <a href="#results" className="ghost-button text-center">
               See Client Results
-            </button>
+            </a>
           </div>
         </motion.div>
 

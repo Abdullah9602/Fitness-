@@ -30,9 +30,9 @@ function Navbar() {
           <a href="#services" className="hover:text-mint transition-colors">Services</a>
           <a href="#results" className="hover:text-mint transition-colors">Results</a>
           <a href="#pricing" className="hover:text-mint transition-colors">Pricing</a>
-          <button className="bg-mint text-charcoal px-6 py-2 rounded-full hover:bg-mint-dark transition-all duration-300">
+          <a href="#book" className="bg-mint text-charcoal px-6 py-2 rounded-full hover:bg-mint-dark transition-all duration-300">
             Book Call
-          </button>
+          </a>
         </div>
 
         <button 
@@ -53,7 +53,7 @@ function Navbar() {
           <a href="#services" onClick={() => setIsOpen(false)}>Services</a>
           <a href="#results" onClick={() => setIsOpen(false)}>Results</a>
           <a href="#pricing" onClick={() => setIsOpen(false)}>Pricing</a>
-          <button className="mint-button w-full">Book Call</button>
+          <a href="#book" onClick={() => setIsOpen(false)} className="mint-button w-full">Book Call</a>
         </motion.div>
       )}
     </nav>
@@ -130,13 +130,13 @@ export default function App() {
       <main>
         <Hero />
         <SocialProof />
-        <div id="services"><Services /></div>
+        <Services />
         <Process />
         <About />
-        <div id="results"><Results /></div>
+        <Results />
         <Pricing />
         <LeadCapture />
-        <div id="faq"><FAQ /></div>
+        <FAQ />
         <FinalCTA />
       </main>
 

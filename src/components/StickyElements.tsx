@@ -48,13 +48,13 @@ export default function StickyElements() {
             className="fixed bottom-0 left-0 right-0 z-[60] md:hidden bg-charcoal/80 backdrop-blur-xl border-t border-white/10 p-4"
           >
             <div className="flex gap-4">
-              <button className="flex-1 mint-button flex items-center justify-center gap-2 py-4">
+              <a href="#book" className="flex-1 mint-button flex items-center justify-center gap-2 py-4">
                 <Calendar className="w-5 h-5" />
                 Book Free Call
-              </button>
-              <button className="w-16 h-16 ghost-button flex items-center justify-center p-0">
+              </a>
+              <a href="tel:+15550000000" className="w-16 h-16 ghost-button flex items-center justify-center p-0">
                 <Phone className="w-6 h-6" />
-              </button>
+              </a>
             </div>
           </motion.div>
         )}

@@ -3,7 +3,7 @@ import { Calendar, Clock, ShieldCheck } from 'lucide-react';
 
 export default function FinalCTA() {
   return (
-    <section className="relative py-32 bg-charcoal overflow-hidden">
+    <section id="book" className="relative py-32 bg-charcoal overflow-hidden scroll-mt-24">
       {/* Cinematic Background */}
       <div className="absolute inset-0 z-0">
         <img 

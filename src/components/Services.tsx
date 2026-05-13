@@ -6,31 +6,35 @@ const services = [
     icon: UserCheck,
     title: "1-on-1 Coaching",
     benefit: "Stop guessing. Get a custom roadmap tailored to your body, injuries, and hectic schedule.",
-    cta: "Apply for 1-on-1"
+    cta: "Apply for 1-on-1",
+    href: "#book"
   },
   {
     icon: Smartphone,
     title: "Online Training Programs",
     benefit: "Train anywhere, anytime. Your elite digital PT right in your pocket. Perfect for frequent travelers.",
-    cta: "View Programs"
+    cta: "View Programs",
+    href: "#pricing"
   },
   {
     icon: Utensils,
     title: "Nutrition Guidance",
     benefit: "Eat what you love. Learn simple macro-balancing for sustainable fat loss—no Tupperware tilapia required.",
-    cta: "Get Nutrition Help"
+    cta: "Get Nutrition Help",
+    href: "#book"
   },
   {
     icon: Brain,
     title: "Mental Wellness Coaching",
     benefit: "Beat burnout. Integrated stress management, sleep optimization, and habit coaching to fix your routine.",
-    cta: "Optimize My Mind"
+    cta: "Optimize My Mind",
+    href: "#book"
   }
 ];
 
 export default function Services() {
   return (
-    <section className="py-24 bg-charcoal">
+    <section id="services" className="py-24 bg-charcoal scroll-mt-24">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-extrabold mb-4">
@@ -55,9 +59,9 @@ export default function Services() {
               <p className="text-white/60 mb-8 leading-relaxed">
                 {s.benefit}
               </p>
-              <button className="text-mint font-bold flex items-center gap-2 group-hover:gap-4 transition-all duration-300">
+              <a href={s.href} className="text-mint font-bold flex items-center gap-2 group-hover:gap-4 transition-all duration-300">
                 {s.cta} <span>&rarr;</span>
-              </button>
+              </a>
             </motion.div>
           ))}
         </div>

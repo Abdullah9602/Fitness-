@@ -58,9 +58,9 @@ export default function About() {
             </div>
           </div>
 
-          <button className="ghost-button">
+          <a href="#book" className="ghost-button inline-block text-center">
             Read My Full Story
-          </button>
+          </a>
         </motion.div>
       </div>
     </section>
