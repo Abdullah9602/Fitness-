@@ -34,11 +34,11 @@ export default function Hero() {
           </div>
 
           <div className="flex flex-col sm:flex-row gap-4">
-            <a href="#book" className="mint-button text-center">
-              Book Free Consultation
+            <a href="#ai-generator" className="mint-button text-center">
+              Try the AI Planner
             </a>
-            <a href="#results" className="ghost-button text-center">
-              See Client Results
+            <a href="#book" className="ghost-button text-center">
+              Book Consultation
             </a>
           </div>
         </motion.div>

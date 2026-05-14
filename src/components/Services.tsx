@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { UserCheck, Smartphone, Utensils, Brain } from 'lucide-react';
+import { UserCheck, Smartphone, Utensils, Brain, Sparkles } from 'lucide-react';
 
 const services = [
   {
@@ -10,11 +10,11 @@ const services = [
     href: "#book"
   },
   {
-    icon: Smartphone,
-    title: "Online Training Programs",
-    benefit: "Train anywhere, anytime. Your elite digital PT right in your pocket. Perfect for frequent travelers.",
-    cta: "View Programs",
-    href: "#pricing"
+    icon: Sparkles,
+    title: "AI Coaching Tools",
+    benefit: "Scale your coaching with our proprietary AI that generates periodized plans for your clients in seconds.",
+    cta: "Try the Generator",
+    href: "#ai-generator"
   },
   {
     icon: Utensils,

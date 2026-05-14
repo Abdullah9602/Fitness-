@@ -10,7 +10,8 @@ import LeadCapture from './components/LeadCapture';
 import FAQ from './components/FAQ';
 import FinalCTA from './components/FinalCTA';
 import StickyElements from './components/StickyElements';
-import { Menu, X } from 'lucide-react';
+import AIWorkoutSection from './components/AIWorkoutSection';
+import { Menu, X, Sparkles } from 'lucide-react';
 import { useState } from 'react';
 
 function Navbar() {
@@ -28,6 +29,10 @@ function Navbar() {
 
         <div className="hidden md:flex items-center gap-8 font-bold text-sm uppercase tracking-widest">
           <a href="#services" className="hover:text-mint transition-colors">Services</a>
+          <a href="#ai-generator" className="flex items-center gap-1.5 text-mint hover:text-white transition-colors">
+            <Sparkles className="w-4 h-4" />
+            AI Planner
+          </a>
           <a href="#results" className="hover:text-mint transition-colors">Results</a>
           <a href="#pricing" className="hover:text-mint transition-colors">Pricing</a>
           <a href="#book" className="bg-mint text-charcoal px-6 py-2 rounded-full hover:bg-mint-dark transition-all duration-300">
@@ -51,6 +56,10 @@ function Navbar() {
           className="md:hidden bg-charcoal border-b border-white/10 p-6 flex flex-col gap-6 font-bold text-lg text-center"
         >
           <a href="#services" onClick={() => setIsOpen(false)}>Services</a>
+          <a href="#ai-generator" onClick={() => setIsOpen(false)} className="text-mint flex items-center justify-center gap-2">
+            <Sparkles className="w-5 h-5" />
+            AI Planner
+          </a>
           <a href="#results" onClick={() => setIsOpen(false)}>Results</a>
           <a href="#pricing" onClick={() => setIsOpen(false)}>Pricing</a>
           <a href="#book" onClick={() => setIsOpen(false)} className="mint-button w-full">Book Call</a>
@@ -130,6 +139,7 @@ export default function App() {
       <main>
         <Hero />
         <SocialProof />
+        <AIWorkoutSection />
         <Services />
         <Process />
         <About />
